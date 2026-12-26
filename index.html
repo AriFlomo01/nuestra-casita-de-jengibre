@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una carta para ti 💙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Copos de nieve -->
+    <div id="nieve"></div>
+
+    <main class="contenedor">
+
+        <h1 class="titulo">Tengo algo para ti... ❄️</h1>
+        <p class="subtitulo">Toca el sobre para descubrirlo 💌</p>
+
+        <div class="escena" id="escena">
+
+            <button class="sobre" id="sobre"
+                    aria-label="Abrir carta">
+
+                <span class="sobre-atras"></span>
+                <span class="solapa"></span>
+                <span class="sobre-frente"></span>
+                <span class="sello">❤️</span>
+
+            </button>
+
+            <div class="carta" id="carta">
+                <div class="adorno">❄️ 💙 ❄️</div>
+
+                <h2>Para ti, mi amor ❤️</h2>
+
+                <p>
+                    Tengo una invitación muy especial
+                    para nosotros...
+                </p>
+
+                <p>
+                    ¿Te gustaría armar una casita
+                    de jengibre conmigo? 🏠🍪
+                </p>
+
+                <p>
+                    No importa si queda perfecta
+                    o un poquito chuequita.
+                    Lo más bonito será compartir
+                    ese momento contigo.
+                </p>
+
+                <p class="firma">
+                    Con mucho amor, para ti. ❤️
+                </p>
+
+                <button class="aceptar" id="aceptar">
+                    ¡Siiii, acepto! 💕
+                </button>
+
+                <p class="respuesta" id="respuesta"></p>
+            </div>
+        </div>
+
+<!-- SEGUNDA PANTALLA: NUESTRA CITA -->
+<section class="pantalla-cita" id="pantallaCita">
+
+    <div class="tarjeta-cita">
+
+        <span class="etiqueta">
+            ❄️ NUESTRA CITA NAVIDEÑA ❄️
+        </span>
+
+        <h2>¡Tenemos una cita! ❤️</h2>
+
+        
+        <p class="intro-cita">
+            Una tarde para estar juntitos,
+            ponernos nuestras pijamas iguales,
+            comer cositas ricas, ver una serie
+            y construir nuestra casita de jengibre.
+            🏠🍪📺❤️
+        </p>
+
+       
+        <div class="datos-cita">
+
+            <!-- FECHA -->
+            <div class="dato">
+                <span>📅</span>
+                <h3>Fecha</h3>
+                <p>Sábado 2 de enero de 2027 💕</p>
+            </div>
+
+            <!-- HORA -->
+            <div class="dato">
+                <span>🕐</span>
+                <h3>Hora</h3>
+                <p>1:00 p. m. ✨</p>
+            </div>
+
+            
+            
+            <!-- UBICACIÓN DE NUESTRA CITA -->
+
+            <a
+                class="dato dato-lugar"
+                href="https://www.google.com/maps/search/?api=1&amp;query=La%20Plazoleta%20158%2C%20La%20Fortaleza%2C%2055067%20Ecatepec%20de%20Morelos%2C%20Mexico"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir ubicación de nuestra cita en Google Maps"
+            >
+                <span>📍</span>
+
+                <h3>Lugar</h3>
+
+                <p>
+                    La Plazoleta 158,<br>
+                    La Fortaleza, 55067,<br>
+                    Ecatepec de Morelos, Méx. 🏡
+                </p>
+
+                <span class="texto-maps">
+                    📍 Ver ubicación en Maps
+                </span>
+            </a>
+
+
+
+            <!-- PLAN -->
+            <div class="dato">
+                <span>🏠</span>
+                <h3>Nuestro plan</h3>
+                <p>
+                    Armar nuestra casita de jengibre
+                    mientras vemos una serie
+                    juntitos. 📺🍪❤️
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="seccion-compras">
+
+            <h3>🛒 Nuestra lista de compras</h3>
+
+            <p>
+                Vamos a preparar todo para
+                nuestra cita especial.
+            </p>
+
+            <div class="lista-compras">
+
+                <label>
+                    <input type="checkbox">
+                    Kit de casita de jengibre 🏠
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Pijamas navideñas iguales para los dos 🎄❤️
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Snacks: Cheetos, cacahuates o papitas 🍿
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Bebidas: refresco, jugo o lo que se nos antoje 🥤
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Comida para compartir (si decidimos comer aparte) 🍕
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Mucho amor y paciencia ❤️
+                </label>
+
+            </div>
+
+            <p class="contador" id="contador">
+                0 de 6 cosas listas
+            </p>
+
+        </div>
+
+        <!-- CUENTA REGRESIVA -->
+        <section class="seccion-contador">
+
+            <p class="contador-etiqueta">
+                ❄️ CUENTA REGRESIVA ❄️
+            </p>
+
+            <h3>
+                Cada segundo falta menos
+                para estar juntitos ❤️
+            </h3>
+
+            <div class="cuenta-regresiva">
+
+                <div class="tiempo">
+                    <span id="dias">00</span>
+                    <small>Días</small>
+                </div>
+
+                <div class="tiempo">
+                    <span id="horas">00</span>
+                    <small>Horas</small>
+                </div>
+
+                <div class="tiempo">
+                    <span id="minutos">00</span>
+                    <small>Minutos</small>
+                </div>
+
+                <div class="tiempo">
+                    <span id="segundos">00</span>
+                    <small>Segundos</small>
+                </div>
+
+            </div>
+
+            <p class="mensaje-contador" id="mensajeContador">
+                Sábado 2 de enero de 2027
+                a la 1:00 p. m. 💕
+            </p>
+
+        </section>
+
+
+        <div class="plan-cita">
+            <h3>✨ Nuestro pequeño plan</h3>
+
+            <p>🎶 Poner nuestra música favorita.</p>
+            <p>☕ Preparar algo rico para tomar.</p>
+            <p>🏠 Construir nuestra casita juntos.</p>
+            <p>📸 Tomarnos muchas fotitos.</p>
+            <p>❤️ Disfrutar nuestro tiempo juntos.</p>
+        </div>
+
+        <div class="mensaje-final">
+            <p>
+                No necesitamos una casita perfecta,
+                solo un momento bonito para
+                recordar juntos. ❤️
+            </p>
+        </div>
+
+        <button class="volver" id="volver">
+            💌 Volver a nuestra carta
+        </button>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
